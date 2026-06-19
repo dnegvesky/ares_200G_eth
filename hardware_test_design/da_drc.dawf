@@ -1,0 +1,206 @@
+# (C) 2001-2026 Altera Corporation. All rights reserved.
+# Your use of Altera Corporation's design tools, logic functions and other 
+# software and tools, and its AMPP partner logic functions, and any output 
+# files from any of the foregoing (including device programming or simulation 
+# files), and any associated documentation or information are expressly subject 
+# to the terms and conditions of the Altera Program License Subscription 
+# Agreement, Altera IP License Agreement, or other applicable 
+# license agreement, including, without limitation, that your use is for the 
+# sole purpose of programming logic devices manufactured by Altera and sold by 
+# Altera or its authorized distributors.  Please refer to the applicable 
+# agreement for further details.
+
+
+::drc::add_waiver \
+-description {ISSP} \
+-rule_id {CDC-50001} \
+-query_string {From =~ 'prb|altera_in_system_sources_probes_0|issp_impl|altsource_probe_body_inst|wider_probe_gen.wider_probe_inst'} \
+-stages [list {analysis_final_quartus_sta} {Timing Signoff}] \
+-tag {} \
+-owner {user} \
+-timestamp {2022-02-18*04:48:57} \
+-no_warn
+
+::drc::add_waiver \
+-description {ISSP} \
+-rule_id {CDC-50001} \
+-query_string {To =~ 'prb|altera_in_system_sources_probes_0|issp_impl|altsource_probe_body_inst|wider_probe_gen.wider_probe_inst'} \
+-stages [list {analysis_final_quartus_sta} {Timing Signoff}] \
+-tag {} \
+-owner {user} \
+-timestamp {2022-02-18*04:48:57} \
+-no_warn
+
+::drc::add_waiver \
+-description {ISSP} \
+-rule_id {CDC-50012} \
+-query_string {"From Clock" =~ 'reconfig_clk altera_reserved_tck' && Reason == 'User-specified'} \
+-stages [list {analysis_final_quartus_sta} {Timing Signoff}] \
+-tag {} \
+-owner {user} \
+-timestamp {2022-02-18*10:07:11} \
+-no_warn
+
+::drc::add_waiver \
+-description {JTAG} \
+-rule_id {CDC-50006} \
+-query_string {"Source Nodes" =~ 'jtag_master|altera_jtag_avalon_master_0|jtag_phy_embedded_in_jtag_master|normal.jtag_dc_streaming|sink_crosser|in_data_buffer' && "Synchronization Nodes" =~ 'jtag_master|altera_jtag_avalon_master_0|jtag_phy_embedded_in_jtag_master|normal.jtag_dc_streaming|sink_crosser|out_data_buffer' && "From Clock" =~ 'reconfig_clk' && "To Clock" =~ 'altera_reserved_tck' && "Chain Length" =~ '1'} \
+-stages [list {analysis_final_quartus_sta} {Timing Signoff}] \
+-tag {} \
+-owner {user} \
+-timestamp {2022-02-18*10:18:33} \
+-no_warn
+
+::drc::add_waiver \
+-description {CDC-50006-a} \
+-rule_id {CDC-50006} \
+-query_string {"Source Nodes" =~ 'hw_ip_top|dut|eth_f_0|sip_inst|GEN_JTAG_AVMM.eth_f_jtag_inst|jtag_master_eth_f|eth_f_jtag_int|jtag_phy_embedded_in_jtag_master|normal.jtag_dc_streaming|sink_crosser|in_data_buffer' && "Synchronization Nodes" =~ 'hw_ip_top|dut|eth_f_0|sip_inst|GEN_JTAG_AVMM.eth_f_jtag_inst|jtag_master_eth_f|eth_f_jtag_int|jtag_phy_embedded_in_jtag_master|normal.jtag_dc_streaming|sink_crosser|out_data_buffer' && "From Clock" =~ 'reconfig_clk' && "To Clock" =~ 'altera_reserved_tck' && "Chain Length" =~ '1' } \
+-stages [list {analysis_final_quartus_sta} {Timing Signoff}] \
+-tag {} \
+-owner {user} \
+-timestamp {2022-02-18*10:16:41} \
+-no_warn
+
+::drc::add_waiver \
+-description {JTAG} \
+-rule_id {CDC-50003} \
+-query_string {From =~ 'jtag_master|altera_jtag_avalon_master_0' && To =~ 'jtag_master|altera_jtag_avalon_master_0' && "From Clock" =~ 'altera_reserved_tck' && "To Clock" =~ 'reconfig_clk' && "Control Signal" =~ 'jtag_master|altera_jtag_avalon_master_0' } \
+-stages [list {analysis_final_quartus_sta} {Timing Signoff}] \
+-tag {} \
+-owner {user} \
+-timestamp {2022-02-18*10:16:41} \
+-no_warn
+
+::drc::add_waiver \
+-description {CDC-50003-a} \
+-rule_id {CDC-50003} \
+-query_string {From =~ 'hw_ip_top|dut|eth_f_0|sip_inst|GEN_JTAG_AVMM.eth_f_jtag_inst|jtag_master_eth_f|eth_f_jtag_int|' && To =~ 'hw_ip_top|dut|eth_f_0|sip_inst|GEN_JTAG_AVMM.eth_f_jtag_inst|jtag_master_eth_f|eth_f_jtag_int|' && "From Clock" =~ 'altera_reserved_tck' && "To Clock" =~ 'reconfig_clk' && "Control Signal" =~ 'hw_ip_top|dut|eth_f_0|sip_inst|GEN_JTAG_AVMM.eth_f_jtag_inst|jtag_master_eth_f|eth_f_jtag_int|'} \
+-stages [list {analysis_final_quartus_sta} {Timing Signoff}] \
+-tag {} \
+-owner {user} \
+-timestamp {2022-02-18*10:16:41} \
+-no_warn
+
+::drc::add_waiver \
+-description {RDC-50001-d} \
+-rule_id {RDC-50001} \
+-query_string {"Reset Chain Register Heads" =~ 'jtag_master|altera_jtag_avalon_master_0|rst_controller|alt_rst_sync_uq1|altera_reset_synchronizer_int_chain' && "Reset Sources" =~ 'sync_reconfig_reset|resync_chains[0].synchronizer_nocut|dreg'} \
+-stages {analysis_final_quartus_sta {Timing Signoff}} \
+-tag {} \
+-timestamp {2022-04-28*05:39:06} \
+-owner {user} \
+-no_warn
+	
+::drc::add_waiver \
+-description {RDC-50001-e} \
+-rule_id {RDC-50001} \
+-query_string {"Reset Chain Register Heads" =~ 'auto_fab_0|alt_sld_fab_0|alt_sld_fab_0|stfabric|mgmt_rst_synch_0|alt_rst_sync_uq1|altera_reset_synchronizer_int_chain' && "Reset Sources" =~ 'auto_fab_0|alt_sld_fab_0|alt_sld_fab_0|stfabric|mgmt_reset_0|agent_reset'} \
+-stages {analysis_final_quartus_sta {Timing Signoff}} \
+-tag {} \
+-timestamp {2022-04-28*05:39:06} \
+-owner {user} \
+-no_warn
+	
+::drc::add_waiver \
+-description {RDC-50001-f} \
+-rule_id {RDC-50001} \
+-query_string {"Reset Chain Register Heads" =~ 'hw_ip_top|dut|eth_f_0|sip_inst|GEN_JTAG_AVMM.eth_f_jtag_inst|jtag_master_eth_f|eth_f_jtag_int|rst_controller|alt_rst_sync_uq1|altera_reset_synchronizer_int_chain' && "Reset Sources" =~ 'sync_reconfig_reset|resync_chains[0].synchronizer_nocut|dreg'} \
+-stages {analysis_final_quartus_sta {Timing Signoff}} \
+-tag {} \
+-timestamp {2022-04-28*05:39:06} \
+-owner {user} \
+-no_warn
+
+::drc::add_waiver \
+-description {CDC-50004} \
+-rule_id {CDC-50004} \
+-query_string {From =~ 'prb|altera_in_system_sources_probes_0|issp_impl|altsource_probe_body_inst|wider_probe_gen' && To =~ 'sync_reconfig_reset|resync_chains[0].synchronizer_nocut|din_s1' && "From Clock" =~ 'altera_reserved_tck' && "To Clock" =~ 'reconfig_clk' && "Control Signal" =~ 'ninit_done_rst_sync|synchronizer_nocut_inst|'} \
+-stages [list {analysis_final_quartus_sta} {Timing Signoff}] \
+-tag {} \
+-timestamp {2022-08-17*01:43:39} \
+-owner {user} \
+-no_warn
+
+::drc::add_waiver \
+-description {RES-50001} \
+-rule_id {RES-50001} \
+-query_string {"Reset Source" =~ 'auto_fab_0|alt_sld_fab_0|alt_sld_fab_0|configresetfabric|conf_reset_src|ag.sdm_gpo_out_user_reset~internal_ctrl_clock.reg' && "Reset Source Clock" =~ 'internal_clk'} \
+-stages [list {analysis_final_quartus_sta} {Timing Signoff}] \
+-tag {} \
+-timestamp {2022-08-19*14:28:09} \
+-owner {user} \
+-no_warn
+
+::drc::add_waiver \
+	-description {CDC-50012-a} \
+	-rule_id {CDC-50012} \
+	-query_string {From =~ 'ninit_done_rst_sync|synchronizer_nocut_inst|' && To =~ 'sync_reconfig_reset|resync_chains[0].synchronizer_nocut|din_s1'} \
+	-stages [list {analysis_final_quartus_sta} {Timing Signoff}] \
+	-tag {} \
+	-timestamp {2022-10-08*07:34:06} \
+	-owner {user} \
+	-no_warn
+
+::drc::add_waiver \
+	-description {CDC-50012-b} \
+	-rule_id {CDC-50012} \
+	-query_string {From =~ 'prb|altera_in_system_sources_probes_0|issp_impl|altsource_probe_body_inst|wider_probe_gen.wider_probe_inst|' && To =~ 'sync_reconfig_reset|resync_chains[0].synchronizer_nocut|din_s1'} \
+	-stages [list {analysis_final_quartus_sta} {Timing Signoff}] \
+	-tag {} \
+	-timestamp {2022-10-08*07:34:06} \
+	-owner {user} \
+	-no_warn
+
+::drc::add_waiver \
+	-description {RDC-50002-a} \
+	-rule_id {RDC-50002} \
+	-query_string {"Reset Chain Register Heads" =~ 'jtag_phy_embedded_in_jtag_master|normal.jtag_dc_streaming|synchronizer|din_s1' && "Reset Sources" =~ 'rst_controller|alt_rst_sync_uq1|altera_reset_synchronizer_int_chain_out'} \
+	-stages [list {analysis_final_quartus_sta} {Timing Signoff}] \
+	-tag {} \
+	-timestamp {2022-10-12*21:30:55} \
+	-owner {user} \
+	-no_warn
+	
+::drc::add_waiver \
+	-description {RDC-50002-b} \
+	-rule_id {RDC-50002} \
+	-query_string {"Reset Chain Register Heads" =~ 'jtag_phy_embedded_in_jtag_master|normal.jtag_dc_streaming|sink_crosser|alt_rst_req_sync_out_rst|' && "Reset Sources" =~ 'rst_controller|alt_rst_sync_uq1|altera_reset_synchronizer_int_chain_out'} \
+	-stages [list {analysis_final_quartus_sta} {Timing Signoff}] \
+	-tag {} \
+	-timestamp {2022-10-12*21:30:55} \
+	-owner {user} \
+	-no_warn
+
+::drc::add_waiver \
+	-description {CDC-50001-a} \
+	-rule_id {CDC-50001} \
+	-query_string {From =~ 'x_f_tile_soft_reset_ctlr_sip_v1|x_ftile_reset|rst_ctrl|' && To =~ 'sys_pll_lock_inv' } \
+	-stages [list {analysis_final_quartus_sta} {Timing Signoff}] \
+	-tag {} \
+	-timestamp {2022-10-12*21:30:55} \
+	-owner {user} \
+	-no_warn
+
+::drc::add_waiver \
+	-description {Reset1} \
+	-rule_id {RES-10204} \
+	-query_string {Path =~ 'hw_ip_top|dut|eth_f_0|sip_inst|csr_inst|GEN_PAUSE.u0|eth_f_por'} \
+	-stages {{Analysis & Elaboration}} \
+	-tag {} \
+	-timestamp {2023-10-19*01:29:10} \
+	-owner {user} \
+	-no_warn
+
+::drc::add_waiver \
+	-description {Reset2} \
+	-rule_id {RES-10204} \
+	-query_string {Path =~ 'reset|altera_s10_user_rst_clkgate_0'} \
+	-stages {{Analysis & Elaboration}} \
+	-tag {} \
+	-timestamp {2023-10-19*13:05:49} \
+	-owner {user} \
+	-no_warn
+
+
+
+

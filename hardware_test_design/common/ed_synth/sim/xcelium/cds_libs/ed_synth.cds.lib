@@ -1,0 +1,5 @@
+
+DEFINE                     work     ./../libraries/work/    
+DEFINE                     ed_synth ./../libraries/ed_synth/
+INCLUDE simulator.cds.lib                                   
+SOFTINCLUDE device.cds.lib                                  

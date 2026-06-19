@@ -1,0 +1,5 @@
+
+DEFINE                     work                    ./../libraries/work/                   
+DEFINE                     altera_gpio_core10_2210 ./../libraries/altera_gpio_core10_2210/
+INCLUDE simulator.cds.lib                                                                 
+SOFTINCLUDE device.cds.lib                                                                

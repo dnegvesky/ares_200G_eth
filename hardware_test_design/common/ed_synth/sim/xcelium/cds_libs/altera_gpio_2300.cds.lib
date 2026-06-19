@@ -1,0 +1,5 @@
+
+DEFINE                     work             ./../libraries/work/            
+DEFINE                     altera_gpio_2300 ./../libraries/altera_gpio_2300/
+INCLUDE simulator.cds.lib                                                   
+SOFTINCLUDE device.cds.lib                                                  

@@ -1,0 +1,6 @@
+
+DEFINE                     altera_common_sv_packages ./../libraries/altera_common_sv_packages/
+DEFINE                     work                      ./../libraries/work/                     
+DEFINE                     systemclk_f_0             ./../libraries/systemclk_f_0/            
+INCLUDE simulator.cds.lib                                                                     
+SOFTINCLUDE device.cds.lib                                                                    

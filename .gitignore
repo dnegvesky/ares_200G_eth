@@ -1,0 +1,12 @@
+**/dni/
+**/qdb/
+**/output_files/*
+**/tmp-clearbox/
+
+**/i_reconfig_pll/
+
+*.qarlog
+*.qws
+
+!.gitignore
+!**/output_files/*.sof

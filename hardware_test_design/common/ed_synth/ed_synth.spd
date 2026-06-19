@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<simPackage>
+ <file
+   path="altera_gpio_core10_2210/sim/altera_gpio.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_gpio_core10_2210"
+   simulator="ncsim, vcs, vcsmx, riviera" />
+ <file
+   path="altera_gpio_core10_2210/sim/mentor/altera_gpio.sv"
+   type="SYSTEM_VERILOG_ENCRYPT"
+   library="altera_gpio_core10_2210"
+   simulator="modelsim" />
+ <file
+   path="altera_gpio_2300/sim/ed_synth_altera_gpio_2300_v4fbbza.vhd"
+   type="VHDL"
+   library="altera_gpio_2300"
+   hasInlineConfiguration="true" />
+ <file
+   path="sim/ed_synth.vhd"
+   type="VHDL"
+   library="ed_synth"
+   hasInlineConfiguration="true" />
+ <topLevel name="ed_synth.ed_synth" />
+ <deviceFamily name="agilex7" />
+ <device name="AGFB012R24C2I2V" />
+</simPackage>

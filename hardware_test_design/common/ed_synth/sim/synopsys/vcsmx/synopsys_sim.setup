@@ -1,0 +1,9 @@
+
+WORK > DEFAULT
+DEFAULT:                          ./libraries/work/                   
+work:                             ./libraries/work/                   
+altera_gpio_core10_2210:          ./libraries/altera_gpio_core10_2210/
+altera_gpio_2300:                 ./libraries/altera_gpio_2300/       
+ed_synth:                         ./libraries/ed_synth/               
+OTHERS=_device_synopsys_sim.setup                                     
+LIBRARY_SCAN = TRUE

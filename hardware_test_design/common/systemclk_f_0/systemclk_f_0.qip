@@ -1,0 +1,51 @@
+set_global_assignment -entity "systemclk_f_0" -library "systemclk_f_0" -name IP_TOOL_NAME "QsysPrimePro"
+set_global_assignment -entity "systemclk_f_0" -library "systemclk_f_0" -name IP_TOOL_VERSION "26.1"
+set_global_assignment -entity "systemclk_f_0" -library "systemclk_f_0" -name IP_TOOL_ENV "QsysPrimePro"
+set_global_assignment -entity "systemclk_f_0" -library "systemclk_f_0" -name IP_TOOL_VENDOR_NAME "Altera Corporation"
+set_global_assignment -entity "systemclk_f_0" -library "systemclk_f_0" -name IP_TOP_LEVEL_COMPONENT_NAME "systemclk_f"
+set_global_assignment -entity "systemclk_f_0" -library "systemclk_f_0" -name PRE_COMPILED_MODULE "ON"
+set_global_assignment -entity "systemclk_f_0" -library "systemclk_f_0" -name OCS_IP_FILE [file join $::quartus(qip_path) "../systemclk_f_0.ip"]
+set_global_assignment -entity "systemclk_f_0" -library "systemclk_f_0" -name OCS_IP_TYPE "systemclk_f"
+set_global_assignment -entity "systemclk_f_0" -library "systemclk_f_0" -name OCS_IP_VERSION "4.0.4"
+set_global_assignment -entity "systemclk_f_0" -library "systemclk_f_0" -name OCS_IP_HASH "prlljuy"
+set_global_assignment -library "systemclk_f_0" -name SOPCINFO_FILE [file join $::quartus(qip_path) "systemclk_f_0.sopcinfo"]
+set_global_assignment -entity "systemclk_f_0" -library "systemclk_f_0" -name SLD_INFO "QSYS_NAME systemclk_f_0 HAS_SOPCINFO 1 GENERATION_ID 0"
+set_global_assignment -library "systemclk_f_0" -name MISC_FILE [file join $::quartus(qip_path) "systemclk_f_0.cmp"]
+set_global_assignment -entity "systemclk_f_0" -library "systemclk_f_0" -name IP_TARGETED_DEVICE_FAMILY "Agilex 7"
+set_global_assignment -entity "systemclk_f_0" -library "systemclk_f_0" -name IP_GENERATED_DEVICE_FAMILY "{Agilex 7}"
+set_global_assignment -entity "systemclk_f_0" -library "systemclk_f_0" -name IP_QSYS_MODE "STANDALONE"
+set_global_assignment -name SYNTHESIS_ONLY_QIP ON
+set_global_assignment -library "systemclk_f_0" -name MISC_FILE [file join $::quartus(qip_path) "../systemclk_f_0.ip"]
+
+set_global_assignment -entity "systemclk_f_0_systemclk_f_404_prlljuy" -library "systemclk_f_404" -name IP_COMPONENT_NAME "c3lzdGVtY2xrX2ZfMF9zeXN0ZW1jbGtfZl80MDRfcHJsbGp1eQ=="
+set_global_assignment -entity "systemclk_f_0_systemclk_f_404_prlljuy" -library "systemclk_f_404" -name IP_COMPONENT_DISPLAY_NAME "Ri1UaWxlIFJlZmVyZW5jZSBhbmQgU3lzdGVtIFBMTCBDbG9ja3MgSVA="
+set_global_assignment -entity "systemclk_f_0_systemclk_f_404_prlljuy" -library "systemclk_f_404" -name IP_COMPONENT_REPORT_HIERARCHY "Off"
+set_global_assignment -entity "systemclk_f_0_systemclk_f_404_prlljuy" -library "systemclk_f_404" -name IP_COMPONENT_INTERNAL "Off"
+set_global_assignment -entity "systemclk_f_0_systemclk_f_404_prlljuy" -library "systemclk_f_404" -name IP_COMPONENT_AUTHOR "QWx0ZXJhIENvcnBvcmF0aW9u"
+set_global_assignment -entity "systemclk_f_0_systemclk_f_404_prlljuy" -library "systemclk_f_404" -name IP_COMPONENT_VERSION "NC4wLjQ="
+set_global_assignment -entity "systemclk_f_0_systemclk_f_404_prlljuy" -library "systemclk_f_404" -name IP_COMPONENT_DESCRIPTION "Ri1UaWxlIFJlZmVyZW5jZSBhbmQgU3lzdGVtUExMIENsb2Nrcy4="
+set_global_assignment -entity "systemclk_f_0_systemclk_f_404_prlljuy" -library "systemclk_f_404" -name IP_COMPONENT_GROUP "SW50ZXJmYWNlIFByb3RvY29scy9UcmFuc2NlaXZlciBQSFk="
+set_global_assignment -entity "systemclk_f_0_systemclk_f_404_prlljuy" -library "systemclk_f_404" -name IP_COMPONENT_DOCUMENTATION_LINK "aHR0cHM6Ly93d3cuaW50ZWwuY29tL2NvbnRlbnQvd3d3L3VzL2VuL2RvY3MvcHJvZ3JhbW1hYmxlLzY4Mzg3Mi5odG1s"
+set_global_assignment -entity "systemclk_f_0" -library "systemclk_f_0" -name IP_COMPONENT_NAME "c3lzdGVtY2xrX2ZfMA=="
+set_global_assignment -entity "systemclk_f_0" -library "systemclk_f_0" -name IP_COMPONENT_DISPLAY_NAME "c3lzdGVt"
+set_global_assignment -entity "systemclk_f_0" -library "systemclk_f_0" -name IP_COMPONENT_REPORT_HIERARCHY "On"
+set_global_assignment -entity "systemclk_f_0" -library "systemclk_f_0" -name IP_COMPONENT_INTERNAL "Off"
+set_global_assignment -entity "systemclk_f_0" -library "systemclk_f_0" -name IP_COMPONENT_AUTHOR "QWx0ZXJhIENvcnBvcmF0aW9u"
+set_global_assignment -entity "systemclk_f_0" -library "systemclk_f_0" -name IP_COMPONENT_VERSION "MS4w"
+
+set_instance_assignment -name QUICK_ELAB_TILE_IP "ctfb_tile" -entity systemclk_f_0_systemclk_f_404_prlljuy
+set_instance_assignment -name QUICK_ELAB_TILE_IP_PROPERTY {{"SYSTEM_CLK_IP" : "yes", "NO_DR" : "yes"}} -entity systemclk_f_0_systemclk_f_404_prlljuy
+set_instance_assignment -name REQUIRE_PLL_INITIALIZATION_CLOCK ON -to x_hip -entity systemclk_f_0_systemclk_f_404_prlljuy
+
+set_global_assignment -library "systemclk_f_404" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "systemclk_f_404/synth/ft_avmm_32to8_bridge.sv"]
+set_global_assignment -library "systemclk_f_404" -name VERILOG_FILE [file join $::quartus(qip_path) "systemclk_f_404/synth/syspll_f_alt_xcvr_resync_std.v"]
+set_global_assignment -library "systemclk_f_404" -name VERILOG_FILE [file join $::quartus(qip_path) "systemclk_f_404/synth/syspll_f_altera_std_synchronizer_nocut.v"]
+set_global_assignment -library "systemclk_f_404" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "systemclk_f_404/synth/systemclk_f_0_systemclk_f_404_prlljuy.sv"]
+set_instance_assignment -entity "systemclk_f_0_systemclk_f_404_prlljuy" -library "systemclk_f_404" -name SDC_ENTITY_FILE [file join $::quartus(qip_path) "systemclk_f_404/synth/systemclk_f_0_systemclk_f_404_prlljuy.sdc"] -no_sdc_promotion 
+set_global_assignment -library "systemclk_f_0" -name VERILOG_FILE [file join $::quartus(qip_path) "synth/systemclk_f_0.v"]
+
+
+set_global_assignment -entity "systemclk_f_0_systemclk_f_404_prlljuy" -library "systemclk_f_404" -name IP_TOOL_NAME "systemclk_f"
+set_global_assignment -entity "systemclk_f_0_systemclk_f_404_prlljuy" -library "systemclk_f_404" -name IP_TOOL_VERSION "4.0.4"
+set_global_assignment -entity "systemclk_f_0_systemclk_f_404_prlljuy" -library "systemclk_f_404" -name IP_TOOL_ENV "QsysPrimePro"
+

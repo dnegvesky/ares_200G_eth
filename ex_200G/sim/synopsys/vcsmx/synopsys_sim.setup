@@ -1,0 +1,32 @@
+
+WORK > DEFAULT
+DEFAULT:                                ./libraries/work/                                  
+work:                                   ./libraries/work/                                  
+f_tile_soft_reset_ctlr_ip_v1:           ./libraries/f_tile_soft_reset_ctlr_ip_v1/          
+ctf_avmm1_ai_arbiter:                   ./libraries/ctf_avmm1_ai_arbiter/                  
+ctf_avmm2_ai_arbiter:                   ./libraries/ctf_avmm2_ai_arbiter/                  
+eth_f_hw_auto_tiles:                    ./libraries/eth_f_hw_auto_tiles/                   
+altera_common_sv_packages:              ./libraries/altera_common_sv_packages/             
+altera_jtag_dc_streaming_191:           ./libraries/altera_jtag_dc_streaming_191/          
+timing_adapter_1950:                    ./libraries/timing_adapter_1950/                   
+altera_avalon_sc_fifo_1932:             ./libraries/altera_avalon_sc_fifo_1932/            
+altera_avalon_st_bytes_to_packets_1922: ./libraries/altera_avalon_st_bytes_to_packets_1922/
+altera_avalon_st_packets_to_bytes_1922: ./libraries/altera_avalon_st_packets_to_bytes_1922/
+altera_avalon_packets_to_master_1922:   ./libraries/altera_avalon_packets_to_master_1922/  
+channel_adapter_1922:                   ./libraries/channel_adapter_1922/                  
+altera_reset_controller_1924:           ./libraries/altera_reset_controller_1924/          
+altera_jtag_avalon_master_191:          ./libraries/altera_jtag_avalon_master_191/         
+eth_f_2020:                             ./libraries/eth_f_2020/                            
+ftile_adme_100:                         ./libraries/ftile_adme_100/                        
+altera_s10_user_rst_clkgate_1949:       ./libraries/altera_s10_user_rst_clkgate_1949/      
+ex_200G:                                ./libraries/ex_200G/                               
+altera_iopll_2110:                      ./libraries/altera_iopll_2110/                     
+eth_f_sys_pll:                          ./libraries/eth_f_sys_pll/                         
+eth_f_jtag_avalon:                      ./libraries/eth_f_jtag_avalon/                     
+altera_in_system_sources_probes_1930:   ./libraries/altera_in_system_sources_probes_1930/  
+probe8:                                 ./libraries/probe8/                                
+reset_ip:                               ./libraries/reset_ip/                              
+systemclk_f_404:                        ./libraries/systemclk_f_404/                       
+systemclk_f_0:                          ./libraries/systemclk_f_0/                         
+OTHERS=_device_synopsys_sim.setup                                                          
+LIBRARY_SCAN = TRUE

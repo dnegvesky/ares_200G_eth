@@ -1,0 +1,74 @@
+<?xml version='1.0'?>
+<simPackage>
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/f_tile_soft_reset_ctlr_ip_v1/maib_filters.sv" library="f_tile_soft_reset_ctlr_ip_v1" type="SYSTEM_VERILOG"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/f_tile_soft_reset_ctlr_ip_v1/f_tile_soft_reset_ctlr_ip_v1.sv" library="f_tile_soft_reset_ctlr_ip_v1" type="SYSTEM_VERILOG"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/f_tile_soft_reset_ctlr_ip_v1/f_tile_soft_reset_ctlr_if_mux_v1.sv" library="f_tile_soft_reset_ctlr_ip_v1" type="SYSTEM_VERILOG"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/f_tile_soft_reset_ctlr_ip_v1/intc_dec8_t1.v" library="f_tile_soft_reset_ctlr_ip_v1" type="VERILOG"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/f_tile_soft_reset_ctlr_ip_v1/alt_jtagsr_adapt.v" library="f_tile_soft_reset_ctlr_ip_v1" type="VERILOG"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/f_tile_soft_reset_ctlr_ip_v1/intc_lut6.v" library="f_tile_soft_reset_ctlr_ip_v1" type="VERILOG"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/f_tile_soft_reset_ctlr_ip_v1/intc_mlab.v" library="f_tile_soft_reset_ctlr_ip_v1" type="VERILOG"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/f_tile_soft_reset_ctlr_ip_v1/intc_mlab20_a1r1w1.v" library="f_tile_soft_reset_ctlr_ip_v1" type="VERILOG"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/f_tile_soft_reset_ctlr_ip_v1/intc_sync20_m.v" library="f_tile_soft_reset_ctlr_ip_v1" type="VERILOG"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/f_tile_soft_reset_ctlr_ip_v1/nios_jtagsr.v" library="f_tile_soft_reset_ctlr_ip_v1" type="VERILOG"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/f_tile_soft_reset_ctlr_ip_v1/nios_nios2_smg.v" library="f_tile_soft_reset_ctlr_ip_v1" type="VERILOG"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/f_tile_soft_reset_ctlr_ip_v1/nios_rst_ctrl.v" library="f_tile_soft_reset_ctlr_ip_v1" type="VERILOG"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/f_tile_soft_reset_ctlr_ip_v1/altera_std_synchronizer_nocut.v" library="f_tile_soft_reset_ctlr_ip_v1" type="VERILOG"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/f_tile_soft_reset_ctlr_ip_v1/intc_gdr_rst_i_synchronizers.v" library="f_tile_soft_reset_ctlr_ip_v1" type="VERILOG"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/f_tile_soft_reset_ctlr_ip_v1/intc_gdr_rst.sv" library="f_tile_soft_reset_ctlr_ip_v1" type="SYSTEM_VERILOG"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/f_tile_soft_reset_ctlr_ip_v1/ftile_reset.sv" library="f_tile_soft_reset_ctlr_ip_v1" type="SYSTEM_VERILOG"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/f_tile_soft_reset_ctlr_ip_v1/nios2_smg_regfile.hex" library="f_tile_soft_reset_ctlr_ip_v1" type="HEX"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/f_tile_soft_reset_ctlr_ip_v1/rst_ctrl_dram.hex" library="f_tile_soft_reset_ctlr_ip_v1" type="HEX"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/f_tile_soft_reset_ctlr_ip_v1/rst_ctrl_iram.hex" library="f_tile_soft_reset_ctlr_ip_v1" type="HEX"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/f_tile_soft_reset_ctlr_ip_v1/src_ctf_avmm_maib_if.sv" library="f_tile_soft_reset_ctlr_ip_v1" type="SYSTEM_VERILOG"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/f_tile_soft_reset_ctlr_ip_v1/src_ctf_avmm2_soft_logic.sv" library="f_tile_soft_reset_ctlr_ip_v1" type="SYSTEM_VERILOG"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/f_tile_soft_reset_ctlr_ip_v1/src_ft_avmm_32to8_bridge.sv" library="f_tile_soft_reset_ctlr_ip_v1" type="SYSTEM_VERILOG"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/ftile_avmm_arb/ctf_avmm1_ai_arbiter.sv" library="ctf_avmm1_ai_arbiter" type="SYSTEM_VERILOG"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/ftile_avmm_arb/ctf_avmm1_req_gate.sv" library="ctf_avmm1_ai_arbiter" type="SYSTEM_VERILOG"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/ftile_avmm_arb/ctf_avmm_act_select.sv" library="ctf_avmm1_ai_arbiter" type="SYSTEM_VERILOG"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/ftile_avmm_arb/ctf_avmm1_integ_split.sv" library="ctf_avmm1_ai_arbiter" type="SYSTEM_VERILOG"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/ftile_avmm_arb/altera_std_synchronizer_nocut.v" library="ctf_avmm1_ai_arbiter" type="VERILOG"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/ftile_avmm_arb/ctf_avmm2_ai_arbiter.sv" library="ctf_avmm2_ai_arbiter" type="SYSTEM_VERILOG"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/ftile_avmm_arb/ctf_avmm2_req_gate.sv" library="ctf_avmm2_ai_arbiter" type="SYSTEM_VERILOG"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/ftile_avmm_arb/ctf_avmm_act_select.sv" library="ctf_avmm2_ai_arbiter" type="SYSTEM_VERILOG"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/ftile_avmm_arb/ctf_gavmm_page_upd.sv" library="ctf_avmm2_ai_arbiter" type="SYSTEM_VERILOG"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/ftile_avmm_arb/ctf_avmm2_integ_split.sv" library="ctf_avmm2_ai_arbiter" type="SYSTEM_VERILOG"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/ftile_avmm_arb/altera_std_synchronizer_nocut.v" library="ctf_avmm2_ai_arbiter" type="VERILOG"/>
+
+<file path="/home/dan/altera_pro/26.1/quartus/libraries/megafunctions/ftileb_ag_v0.sv" library="eth_f_hw_auto_tiles" type="SYSTEM_VERILOG"/>
+
+<file path="eth_f_hw__z1577b_x5_y0_n0.mif" library="eth_f_hw_auto_tiles" type="MIF"/>
+
+<file path="eth_f_hw_auto_tiles.sv" library="eth_f_hw_auto_tiles" type="SYSTEM_VERILOG"/>
+<deviceFamily name="agilex7"/></simPackage>

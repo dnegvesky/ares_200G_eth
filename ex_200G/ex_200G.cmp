@@ -1,0 +1,94 @@
+	component ex_200G is
+		port (
+			o_clk_pll                       : out std_logic;                                         -- clk
+			i_reconfig_clk                  : in  std_logic                      := 'X';             -- clk
+			i_reconfig_reset                : in  std_logic                      := 'X';             -- reset
+			o_sys_pll_locked                : out std_logic;                                         -- o_sys_pll_locked
+			o_tx_serial                     : out std_logic_vector(3 downto 0);                      -- o_tx_serial
+			i_rx_serial                     : in  std_logic_vector(3 downto 0)   := (others => 'X'); -- i_rx_serial
+			o_tx_serial_n                   : out std_logic_vector(3 downto 0);                      -- o_tx_serial_n
+			i_rx_serial_n                   : in  std_logic_vector(3 downto 0)   := (others => 'X'); -- i_rx_serial_n
+			i_clk_ref                       : in  std_logic                      := 'X';             -- clk
+			i_clk_sys                       : in  std_logic                      := 'X';             -- clk
+			i_reconfig_eth_addr             : in  std_logic_vector(13 downto 0)  := (others => 'X'); -- address
+			i_reconfig_eth_byteenable       : in  std_logic_vector(3 downto 0)   := (others => 'X'); -- byteenable
+			o_reconfig_eth_readdata_valid   : out std_logic;                                         -- readdatavalid
+			i_reconfig_eth_read             : in  std_logic                      := 'X';             -- read
+			i_reconfig_eth_write            : in  std_logic                      := 'X';             -- write
+			o_reconfig_eth_readdata         : out std_logic_vector(31 downto 0);                     -- readdata
+			i_reconfig_eth_writedata        : in  std_logic_vector(31 downto 0)  := (others => 'X'); -- writedata
+			o_reconfig_eth_waitrequest      : out std_logic;                                         -- waitrequest
+			i_clk_tx                        : in  std_logic                      := 'X';             -- clk
+			i_clk_rx                        : in  std_logic                      := 'X';             -- clk
+			i_rst_n                         : in  std_logic                      := 'X';             -- reset_n
+			i_tx_rst_n                      : in  std_logic                      := 'X';             -- reset_n
+			i_rx_rst_n                      : in  std_logic                      := 'X';             -- reset_n
+			o_rst_ack_n                     : out std_logic;                                         -- o_rst_ack_n
+			o_tx_rst_ack_n                  : out std_logic;                                         -- o_tx_rst_ack_n
+			o_rx_rst_ack_n                  : out std_logic;                                         -- o_rx_rst_ack_n
+			o_cdr_lock                      : out std_logic;                                         -- o_cdr_lock
+			o_tx_pll_locked                 : out std_logic;                                         -- o_tx_pll_locked
+			o_tx_lanes_stable               : out std_logic;                                         -- o_tx_lanes_stable
+			o_rx_pcs_ready                  : out std_logic;                                         -- o_rx_pcs_ready
+			o_clk_tx_div                    : out std_logic;                                         -- clk
+			o_clk_rec_div64                 : out std_logic;                                         -- clk
+			o_clk_rec_div                   : out std_logic;                                         -- clk
+			o_rx_block_lock                 : out std_logic;                                         -- o_rx_block_lock
+			o_rx_am_lock                    : out std_logic;                                         -- o_rx_am_lock
+			o_local_fault_status            : out std_logic;                                         -- o_local_fault_status
+			o_remote_fault_status           : out std_logic;                                         -- o_remote_fault_status
+			i_stats_snapshot                : in  std_logic                      := 'X';             -- i_stats_snapshot
+			o_rx_hi_ber                     : out std_logic;                                         -- o_rx_hi_ber
+			o_rx_pcs_fully_aligned          : out std_logic;                                         -- o_rx_pcs_fully_aligned
+			i_tx_mac_data                   : in  std_logic_vector(511 downto 0) := (others => 'X'); -- i_tx_mac_data
+			i_tx_mac_valid                  : in  std_logic                      := 'X';             -- i_tx_mac_valid
+			i_tx_mac_inframe                : in  std_logic_vector(7 downto 0)   := (others => 'X'); -- i_tx_mac_inframe
+			i_tx_mac_eop_empty              : in  std_logic_vector(23 downto 0)  := (others => 'X'); -- i_tx_mac_eop_empty
+			o_tx_mac_ready                  : out std_logic;                                         -- o_tx_mac_ready
+			i_tx_mac_error                  : in  std_logic_vector(7 downto 0)   := (others => 'X'); -- i_tx_mac_error
+			i_tx_mac_skip_crc               : in  std_logic_vector(7 downto 0)   := (others => 'X'); -- i_tx_mac_skip_crc
+			o_rx_mac_data                   : out std_logic_vector(511 downto 0);                    -- o_rx_mac_data
+			o_rx_mac_valid                  : out std_logic;                                         -- o_rx_mac_valid
+			o_rx_mac_inframe                : out std_logic_vector(7 downto 0);                      -- o_rx_mac_inframe
+			o_rx_mac_eop_empty              : out std_logic_vector(23 downto 0);                     -- o_rx_mac_eop_empty
+			o_rx_mac_fcs_error              : out std_logic_vector(7 downto 0);                      -- o_rx_mac_fcs_error
+			o_rx_mac_error                  : out std_logic_vector(15 downto 0);                     -- o_rx_mac_error
+			o_rx_mac_status                 : out std_logic_vector(23 downto 0);                     -- o_rx_mac_status
+			i_tx_pause                      : in  std_logic                      := 'X';             -- i_tx_pause
+			o_rx_pause                      : out std_logic;                                         -- o_rx_pause
+			i_reconfig_xcvr0_addr           : in  std_logic_vector(17 downto 0)  := (others => 'X'); -- address
+			i_reconfig_xcvr0_byteenable     : in  std_logic_vector(3 downto 0)   := (others => 'X'); -- byteenable
+			o_reconfig_xcvr0_readdata_valid : out std_logic;                                         -- readdatavalid
+			i_reconfig_xcvr0_read           : in  std_logic                      := 'X';             -- read
+			i_reconfig_xcvr0_write          : in  std_logic                      := 'X';             -- write
+			o_reconfig_xcvr0_readdata       : out std_logic_vector(31 downto 0);                     -- readdata
+			i_reconfig_xcvr0_writedata      : in  std_logic_vector(31 downto 0)  := (others => 'X'); -- writedata
+			o_reconfig_xcvr0_waitrequest    : out std_logic;                                         -- waitrequest
+			i_reconfig_xcvr1_addr           : in  std_logic_vector(17 downto 0)  := (others => 'X'); -- address
+			i_reconfig_xcvr1_byteenable     : in  std_logic_vector(3 downto 0)   := (others => 'X'); -- byteenable
+			o_reconfig_xcvr1_readdata_valid : out std_logic;                                         -- readdatavalid
+			i_reconfig_xcvr1_read           : in  std_logic                      := 'X';             -- read
+			i_reconfig_xcvr1_write          : in  std_logic                      := 'X';             -- write
+			o_reconfig_xcvr1_readdata       : out std_logic_vector(31 downto 0);                     -- readdata
+			i_reconfig_xcvr1_writedata      : in  std_logic_vector(31 downto 0)  := (others => 'X'); -- writedata
+			o_reconfig_xcvr1_waitrequest    : out std_logic;                                         -- waitrequest
+			i_reconfig_xcvr2_addr           : in  std_logic_vector(17 downto 0)  := (others => 'X'); -- address
+			i_reconfig_xcvr2_byteenable     : in  std_logic_vector(3 downto 0)   := (others => 'X'); -- byteenable
+			o_reconfig_xcvr2_readdata_valid : out std_logic;                                         -- readdatavalid
+			i_reconfig_xcvr2_read           : in  std_logic                      := 'X';             -- read
+			i_reconfig_xcvr2_write          : in  std_logic                      := 'X';             -- write
+			o_reconfig_xcvr2_readdata       : out std_logic_vector(31 downto 0);                     -- readdata
+			i_reconfig_xcvr2_writedata      : in  std_logic_vector(31 downto 0)  := (others => 'X'); -- writedata
+			o_reconfig_xcvr2_waitrequest    : out std_logic;                                         -- waitrequest
+			i_reconfig_xcvr3_addr           : in  std_logic_vector(17 downto 0)  := (others => 'X'); -- address
+			i_reconfig_xcvr3_byteenable     : in  std_logic_vector(3 downto 0)   := (others => 'X'); -- byteenable
+			o_reconfig_xcvr3_readdata_valid : out std_logic;                                         -- readdatavalid
+			i_reconfig_xcvr3_read           : in  std_logic                      := 'X';             -- read
+			i_reconfig_xcvr3_write          : in  std_logic                      := 'X';             -- write
+			o_reconfig_xcvr3_readdata       : out std_logic_vector(31 downto 0);                     -- readdata
+			i_reconfig_xcvr3_writedata      : in  std_logic_vector(31 downto 0)  := (others => 'X'); -- writedata
+			o_reconfig_xcvr3_waitrequest    : out std_logic;                                         -- waitrequest
+			i_clk_pll                       : in  std_logic                      := 'X'              -- clk
+		);
+	end component ex_200G;
+

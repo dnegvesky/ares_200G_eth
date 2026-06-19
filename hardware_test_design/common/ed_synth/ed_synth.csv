@@ -1,0 +1,21 @@
+# system info ed_synth on 2026.06.18.15:05:48
+system_info:
+name,value
+DEVICE,AGFB012R24C2I2V
+DEVICE_FAMILY,Agilex 7
+GENERATION_ID,0
+#
+#
+# Files generated for ed_synth on 2026.06.18.15:05:48
+files:
+filepath,kind,attributes,module,is_top
+sim/ed_synth.vhd,VHDL,CONTAINS_INLINE_CONFIGURATION,ed_synth,true
+altera_gpio_2300/sim/ed_synth_altera_gpio_2300_v4fbbza.vhd,VHDL,CONTAINS_INLINE_CONFIGURATION,ed_synth_altera_gpio_2300_v4fbbza,false
+altera_gpio_core10_2210/sim/altera_gpio.sv,SYSTEM_VERILOG,CADENCE_SPECIFIC SYNOPSYS_SPECIFIC ALDEC_SPECIFIC,altera_gpio,false
+altera_gpio_core10_2210/sim/mentor/altera_gpio.sv,SYSTEM_VERILOG_ENCRYPT,MENTOR_SPECIFIC,altera_gpio,false
+#
+# Map from instance-path to kind of module
+instances:
+instancePath,module
+ed_synth.altera_gpio_0,ed_synth_altera_gpio_2300_v4fbbza
+ed_synth.altera_gpio_0.core,altera_gpio

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<deploy
+ date="2026.06.19.11:14:14"
+ outputDirectory="/home/dan/work/atest/ares_200G_eth/eth_f_0_example_design/hardware_test_design/common/probe8/">
+ <perimeter>
+  <parameter
+     name="AUTO_GENERATION_ID"
+     type="Integer"
+     defaultValue="0"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_UNIQUE_ID"
+     type="String"
+     defaultValue=""
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_DEVICE_FAMILY"
+     type="String"
+     defaultValue="Agilex 7"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_DEVICE"
+     type="String"
+     defaultValue="AGFB012R24C2I2V"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_DEVICE_SPEEDGRADE"
+     type="String"
+     defaultValue="2"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_BOARD"
+     type="String"
+     defaultValue="default"
+     onHdl="0"
+     affectsHdl="1" />
+  <interface name="sources" kind="conduit" start="0">
+   <property name="associatedClock" value="" />
+   <property name="associatedReset" value="" />
+   <property name="prSafe" value="false" />
+   <port name="source" direction="output" role="source" width="4" />
+  </interface>
+  <interface name="probes" kind="conduit" start="0">
+   <property name="associatedClock" value="" />
+   <property name="associatedReset" value="" />
+   <property name="prSafe" value="false" />
+   <port name="probe" direction="input" role="probe" width="8" />
+  </interface>
+ </perimeter>
+ <entity kind="probe8" version="1.0" name="probe8">
+  <parameter name="AUTO_GENERATION_ID" value="0" />
+  <parameter name="AUTO_DEVICE" value="AGFB012R24C2I2V" />
+  <parameter name="AUTO_DEVICE_FAMILY" value="Agilex 7" />
+  <parameter name="AUTO_BOARD" value="default" />
+  <parameter name="AUTO_UNIQUE_ID" value="" />
+  <parameter name="AUTO_DEVICE_SPEEDGRADE" value="2" />
+  <generatedFiles>
+   <file
+       path="/home/dan/work/atest/ares_200G_eth/eth_f_0_example_design/hardware_test_design/common/probe8/synth/probe8.v"
+       attributes="CONTAINS_INLINE_CONFIGURATION" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="/home/dan/work/atest/ares_200G_eth/eth_f_0_example_design/hardware_test_design/common/probe8/synth/probe8.v"
+       attributes="CONTAINS_INLINE_CONFIGURATION" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file
+       path="/home/dan/work/atest/ares_200G_eth/eth_f_0_example_design/hardware_test_design/common/probe8.ip" />
+  </sourceFiles>
+  <childSourceFiles>
+   <file
+       path="/home/dan/altera_pro/26.1/ip/altera/sld/jtag/altera_in_system_sources_probes/altera_in_system_sources_probes_hw.tcl" />
+  </childSourceFiles>
+  <messages>
+   <message level="Info" culprit="probe8">"Generating: probe8"</message>
+   <message level="Info" culprit="probe8">"Generating: altsource_probe_top"</message>
+  </messages>
+ </entity>
+ <entity
+   kind="altera_in_system_sources_probes"
+   version="19.3.0"
+   name="altsource_probe_top">
+  <parameter name="probe_width" value="8" />
+  <parameter name="source_width" value="4" />
+  <parameter name="create_source_clock_enable" value="false" />
+  <parameter name="device_family" value="Agilex 7" />
+  <parameter name="gui_use_auto_index" value="true" />
+  <parameter name="create_source_clock" value="false" />
+  <parameter name="instance_id" value="RSTS" />
+  <parameter name="source_initial_value" value="E" />
+  <parameter name="sld_auto_instance_index" value="YES" />
+  <parameter name="sld_instance_index" value="0" />
+  <parameter name="reset_source" value="false" />
+  <parameter name="active_low_reset" value="0" />
+  <parameter name="enable_metastability" value="NO" />
+  <generatedFiles>
+   <file
+       path="/home/dan/work/atest/ares_200G_eth/eth_f_0_example_design/hardware_test_design/common/probe8/altera_in_system_sources_probes_1930/synth/altsource_probe_top.v"
+       attributes="" />
+   <file
+       path="/home/dan/work/atest/ares_200G_eth/eth_f_0_example_design/hardware_test_design/common/probe8/altera_in_system_sources_probes_1930/synth/altera_in_system_sources_probes.sdc"
+       attributes="NO_SDC_PROMOTION" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="/home/dan/work/atest/ares_200G_eth/eth_f_0_example_design/hardware_test_design/common/probe8/altera_in_system_sources_probes_1930/synth/altsource_probe_top.v"
+       attributes="" />
+   <file
+       path="/home/dan/work/atest/ares_200G_eth/eth_f_0_example_design/hardware_test_design/common/probe8/altera_in_system_sources_probes_1930/synth/altera_in_system_sources_probes.sdc"
+       attributes="NO_SDC_PROMOTION" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file
+       path="/home/dan/altera_pro/26.1/ip/altera/sld/jtag/altera_in_system_sources_probes/altera_in_system_sources_probes_hw.tcl" />
+  </sourceFiles>
+  <childSourceFiles/>
+  <instantiator instantiator="probe8" as="altera_in_system_sources_probes_0" />
+  <messages>
+   <message level="Info" culprit="probe8">"Generating: altsource_probe_top"</message>
+  </messages>
+ </entity>
+</deploy>
